@@ -2,7 +2,7 @@ def transform(num, s):
     if s == "oct":
         return int(oct(num)[2:])
     elif s == "bksp":
-        return 0 if num < 10 else int(str(num)[:-1])
+        return num // 10
     elif s[0] == "*":
         return num * int(s[1])
     elif s[0] == "/":

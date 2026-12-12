@@ -3,10 +3,7 @@ from collections import defaultdict
 from heapq import heappop, heappush
 from math import inf
 
-
-def h(state):
-    return max(dist[p] for p in state)
-
+h = lambda state: max(dist[p] for p in state)
 
 dirs = ((0, 1), (1, 0), (0, -1), (-1, 0))
 ans = 1
